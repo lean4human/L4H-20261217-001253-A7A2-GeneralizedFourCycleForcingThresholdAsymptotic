@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001253-A7A2-GeneralizedFourCycleForcingThresholdAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bc708188f4c2c531213cb10933bd745a0a8d4a60bdd83c3f868b788ee8f3bb7c",
+      "source": {
+        "revision": "db8fed3e6466c865df827204cccf1ff310c8d3d7",
+        "path": "README.md",
+        "sha256": "f80fcc4d55ede5d01c75df20488995b9afd63ff4fb865038a8e28479a200cdef",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, no. 643, main statement, the final question beginning “in particular, is it true that”. The 1977 proceedings trace the underlying extremal question to Section II, item 6, p. 11.",
+        "prior_credit": "Paul Erdős posed the extremal problem and reported a quadratic-order bound for triples with Béla Bollobás in 1977. Zoltán Füredi gave the star-and-matching lower bound in 1984. Yilin Liu’s 2026 manuscript, Theorem 1, proves the asymptotic for every fixed uniformity of at least three. Hao Huang, Jie Ma, and Tianchi Yang give the exact eventual extremal value in uniformity at least four. Leilei Zhang gives an all-orders upper bound in uniformity three."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $t\\ge 3$, is the least number of edges forcing a generalized four-cycle asymptotic to $\\binom{n}{t-1}$ as the number of vertices tends to infinity? Equivalently, does\n$$\\lim_{n\\to\\infty}\\frac{F_t(n)}{\\binom{n}{t-1}}=1$$\nhold for each such $t$?",
+          "title": "Erdős’s asymptotic forcing threshold for generalized four-cycles",
+          "value": "The target specifies the leading constant of the forcing threshold at every fixed uniformity of at least three and permits a direct comparison with the finite extremal bound."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $t\\ge 3$，当顶点数趋于无穷时，强迫出现广义四圈的最小边数是否渐近等于 $\\binom{n}{t-1}$？也就是说，是否总有\n$$\\lim_{n\\to\\infty}\\frac{F_t(n)}{\\binom{n}{t-1}}=1.$$",
+          "title": "Erdős 关于广义四圈强迫阈值的渐近问题",
+          "value": "命题确定每个至少为三的固定一致度下强迫阈值的首项系数，并可与有限顶点数下的极值上界直接比较。"
+        }
+      }
+    }
+  }
 }
